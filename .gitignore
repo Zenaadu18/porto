@@ -1,0 +1,10 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+
+# Raw source photos (processed versions are in assets/images/)
+jas hitam latar merah 1.png
+ChatGPT Image 21 Apr 2026, 11.32.29.png
